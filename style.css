@@ -1,15 +1,16 @@
 html, body {
-  margin: 20px;
-  padding: 10px;
+  margin: 10px;
+  padding: 3px;
+  border: 8px;
   display: center;
   text-align: center;
   font-size: 30px;
-  color: rgb(0,0,0)
+  color: #000000;
+  background-color: rgb(128,163,180);
 }
 canvas {
-  
-  border-radius: 30px;
-  background-color:rgb(214,214,168);
+  margin: center;
+  border-radius: 10px;
   display: block, center;
   flex: center;
   
