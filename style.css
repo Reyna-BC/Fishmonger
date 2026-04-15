@@ -1,0 +1,12 @@
+html, body {
+  margin: 20px;
+  padding: 10px;
+  display: center;
+  text-align: center;
+  color: white;
+}
+canvas {
+  display: block, center;
+  flex: center;
+  background-color:rgb(73,73,71);
+}
